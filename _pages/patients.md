@@ -2,7 +2,7 @@
 title: For patients
 permalink: /patients/
 layout: patients
-description: Book your first appointment, request patient paperwork, and find the practice in Casper, Wyoming.
+description: Book an appointment, find assigned patient paperwork in Jane App, and get directions to the Casper office.
 ---
 
-<p class="lede">Book your visit, request your forms and find the Casper office.</p>
+<p class="lede">Book your visit, complete assigned paperwork in Jane App, and find the Casper office.</p>

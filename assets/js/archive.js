@@ -44,7 +44,7 @@ function render() {
   for (const entry of rows) entry.row.hidden = !visible.has(entry);
   status.textContent = matching.length
     ? `${matching.length} ${matching.length === 1 ? unit : unit + 's'} · Page ${current} of ${pages}`
-    : 'No results match these filters. Try a different category, tag or month.';
+    : 'No results match these filters. Try a different category, tag, or month.';
 
   pagination.replaceChildren();
   pagination.hidden = pages === 1;

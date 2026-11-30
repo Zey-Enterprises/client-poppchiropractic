@@ -1,0 +1,6 @@
+<address>
+  {{ site.title | escape }}<br>
+  {{ site.data.practice.street | escape }}<br>
+  {{ site.data.practice.city | escape }}, {{ site.data.practice.state | escape }} {{ site.data.practice.zip | escape }}<br>
+  <a href="tel:{{ site.data.practice.phone_href }}">{{ site.data.practice.phone | escape }}</a>
+</address>

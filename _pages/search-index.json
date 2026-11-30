@@ -17,7 +17,7 @@ sitemap: false
     {% endfor %}
     {% for video in item.videos %}{{ video.title }} {{ video.topic }} {{ video.description }}{% endfor %}
   {% endcapture %}
-  {% capture metadata %}{{ video_metadata | normalize_whitespace }} {{ item.description }} {{ item.faq_topic }} {{ item.source_heading }} {{ item.hero_open }} {{ item.hero_emphasis }} {{ item.hero_close }} {{ item.welcome_description }} {{ item.categories | join: ' ' }} {{ item.tags | join: ' ' }} {{ item.topics | join: ' ' }} {{ item.media_titles | join: ' ' }}{% if item.layout == 'patients' %} {{ site.data.forms | map: 'title' | join: ' ' }} {{ site.data.forms | map: 'purpose' | join: ' ' }} First appointment what to bring contact insurance details forms JaneApp Pay Bitcoin {{ site.data.practice.street }} {{ site.data.practice.city }}{% endif %}{% endcapture %}
+  {% capture metadata %}{{ video_metadata | normalize_whitespace }} {{ item.description }} {{ item.faq_topic }} {{ item.source_heading }} {{ item.hero_heading }} {{ item.welcome_description }} {{ item.categories | join: ' ' }} {{ item.tags | join: ' ' }} {{ item.topics | join: ' ' }} {{ item.media_titles | join: ' ' }}{% if item.layout == 'patients' %} First appointment what to bring contact insurance details Jane App My Account Intake Forms assigned patient paperwork symptoms history treatment agreements waivers consents {{ site.data.practice.street }} {{ site.data.practice.city }}{% endif %}{% endcapture %}
   {
     "title": {{ item.title | jsonify }},
     "type": {{ type | strip | jsonify }},

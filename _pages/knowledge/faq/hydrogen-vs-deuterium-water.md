@@ -8,8 +8,8 @@ faq_topic: "Wellness and research"
 faq_sources:
   - title: "Water listings"
     url: "/wellness/#hydrohealth"
-  - title: "Portable hydrogen water generator"
-    url: "/wellness/#hydrogen-water-generator"
+  - title: "Molecular Hydrogen Institute"
+    url: "/wellness/#molecular-hydrogen-institute"
   - title: "Scott’s molecular hydrogen seminar"
     url: "/knowledge/videos/molecular-hydrogen-seminar/"
 ---

@@ -10,6 +10,6 @@ faq_sources:
     url: "/knowledge/articles/introduction-to-biohacking/"
 ---
 
-In the introductory article, “biohacking” includes exercise, nutrition, meditation and social interaction. It also describes an earlier focus on mobility.
+In the introductory article, “biohacking” includes exercise, nutrition, meditation, and social interaction. It also describes an earlier focus on mobility.
 
 The introduction explains the scope of topics he wanted to discuss. It gives no supplement regimen or dosing schedule.

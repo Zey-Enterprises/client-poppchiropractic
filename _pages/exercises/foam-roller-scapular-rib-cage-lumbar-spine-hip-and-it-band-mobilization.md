@@ -1,5 +1,5 @@
 ---
-title: "Foam roller mobilization for the shoulder blade, rib cage, lower back, hip and IT band"
+title: "Foam roller mobilization for the shoulder blade, rib cage, lower back, hip, and IT band"
 layout: "protocol"
 permalink: "/knowledge/exercises/foam-roller-scapular-rib-cage-lumbar-spine-hip-and-it-band-mobilization/"
 content_type: "Exercise protocol"

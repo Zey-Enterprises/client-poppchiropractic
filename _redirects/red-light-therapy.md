@@ -1,7 +1,7 @@
 ---
 layout: redirect
 permalink: /red-light-therapy/
-redirect_to: "/wellness/#red-rush-360"
+redirect_to: "/wellness/#light"
 sitemap: false
 search: false
 ---

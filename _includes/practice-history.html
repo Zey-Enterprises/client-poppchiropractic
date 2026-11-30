@@ -1,0 +1,9 @@
+{%- assign anniversary = site.data.practice.practice_anniversary -%}
+{%- assign start_year = anniversary | slice: 0, 4 | plus: 0 -%}
+{%- assign anniversary_day = anniversary | slice: 5, 5 | remove: '-' | plus: 0 -%}
+{%- assign today = site.time | date: '%m%d' | plus: 0 -%}
+{%- assign years = site.time | date: '%Y' | minus: start_year -%}
+{%- if today < anniversary_day -%}
+  {%- assign years = years | minus: 1 -%}
+{%- endif -%}
+<span data-practice-anniversary="{{ anniversary | escape }}" data-practice-timezone="{{ site.timezone | escape }}">{{ years }} year{% unless years == 1 %}s{% endunless %}</span>

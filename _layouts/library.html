@@ -4,7 +4,7 @@ layout: default
 <section class="wrap hub">
   <header class="hub-intro">
     <h1>{{ page.title | escape }}</h1>
-    <p class="lede">Find guides, illustrated exercises, articles and movement demonstrations.</p>
+    <p class="lede">Find guides, illustrated exercises, articles, and movement demonstrations.</p>
     {% include search-form.html %}
   </header>
   <nav class="section-links" aria-label="On this page">
@@ -18,19 +18,19 @@ layout: default
   </section>
   <section class="hub-section" id="exercises">
     <h2>Exercise protocols</h2>
-    <p>Browse Poppkinetic protocols by body area or movement topic. Complete protocols include step-by-step instructions, illustrations and a print option.</p>
+    <p>Browse Poppkinetic protocols by body area or movement topic. Complete protocols include step-by-step instructions, illustrations, and a print option.</p>
     {% include exercise-library.html %}
   </section>
   <section class="hub-section" id="articles">
     <h2>Articles</h2>
-    <p>Read articles on health and research, or browse by category, tag or publication month.</p>
+    <p>Read articles on health and research, or browse by category, tag, or publication month.</p>
     {% assign recent = site.posts | where_exp: "post", "post.content_kind != 'video'" | slice: 0, 5 %}
     {% include article-list.html posts=recent %}
     <a class="inline-link" href="{{ '/knowledge/articles/' | relative_url }}">Browse all articles</a>
   </section>
   <section class="hub-section" id="videos">
     <h2>Video library</h2>
-    <p>Watch exercise demonstrations and explore the Expansion Method in practice.</p>
+    <p>Watch exercise demonstrations and explore the Poppkinetics Chiropractic Method in practice.</p>
     {% include video-directory.html limit=3 %}
     <a class="inline-link" href="{{ '/knowledge/videos/' | relative_url }}">Browse the video library</a>
   </section>

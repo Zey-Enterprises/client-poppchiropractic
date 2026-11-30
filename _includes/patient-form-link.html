@@ -1,5 +1,0 @@
-{% assign patient_form_item = include.form %}
-{% include patient-form-access.html form=patient_form_item %}
-{% if show_patient_form %}
-<a class="button" href="{{ patient_form_item.provider_url | escape }}" target="_blank" rel="noopener noreferrer" data-patient-form data-form-title="{{ patient_form_item.title | escape }}" aria-label="Open form: {{ patient_form_item.title | escape }}">Open form</a>
-{% endif %}

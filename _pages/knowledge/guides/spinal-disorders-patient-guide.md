@@ -5,10 +5,10 @@ layout: "page"
 content_type: "Guide"
 legacy_source: "https://www.poppchiropractic.com/understanding-spinal-disorders"
 related: ["/knowledge/guides/spinal-disorders-self-treatment/"]
-description: "Scott Popp’s 15-point guide to spinal problems, treatment choices and recovery."
+description: "Scott Popp’s 15-point guide to spinal problems, treatment choices, and recovery."
 ---
 
-An overview of spinal problems, treatment choices and recovery by Scott Popp, D.C.
+An overview of spinal problems, treatment choices, and recovery by Scott Popp, D.C.
 
 [Explore the illustrated exercise protocols](/knowledge/#exercises).
 

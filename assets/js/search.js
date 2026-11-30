@@ -48,6 +48,7 @@ async function search() {
       }
     }
     matches.sort((a, b) => b.score - a.score || a.entry.title.localeCompare(b.entry.title));
+    window.siteAnalytics?.search(matches.length, 'website');
     status.textContent = matches.length ? `${matches.length} ${matches.length === 1 ? 'result' : 'results'} for “${query}”.` :
       `No results for “${query}”. Try fewer words or a different term.`;
     for (const {entry} of matches) {

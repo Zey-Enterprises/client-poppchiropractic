@@ -1,7 +1,7 @@
 ---
 layout: redirect
 permalink: /patient-intake-form/
-redirect_to: /patients/#patient-intake
+redirect_to: /patients/#forms
 sitemap: false
 search: false
 ---

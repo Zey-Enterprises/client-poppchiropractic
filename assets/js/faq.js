@@ -33,6 +33,7 @@ function render() {
   }
   status.textContent = count === 1 ? '1 question' : count + ' questions';
   empty.hidden = count !== 0;
+  return count;
 }
 
 function update() {
@@ -42,7 +43,7 @@ function update() {
     else url.searchParams.delete(field.name);
   }
   history.replaceState(null, '', url);
-  render();
+  return render();
 }
 
 function restore() {
@@ -55,11 +56,27 @@ function restore() {
   render();
 }
 
-filters.addEventListener('submit', event => { event.preventDefault(); update(); });
-search.addEventListener('input', update);
+let searchTimer;
+let lastReportedQuery;
+function measureSearch(count) {
+  clearTimeout(searchTimer);
+  const query = search.value.trim();
+  if (!query) lastReportedQuery = undefined;
+  if (!window.siteAnalytics || !query || query === lastReportedQuery) return;
+  searchTimer = setTimeout(() => {
+    lastReportedQuery = query;
+    window.siteAnalytics.search(count, 'faq');
+  }, 600);
+}
+filters.addEventListener('submit', event => { event.preventDefault(); measureSearch(update()); });
+search.addEventListener('input', () => measureSearch(update()));
 topic.addEventListener('change', update);
 sort.addEventListener('change', update);
-filters.addEventListener('reset', () => setTimeout(update, 0));
+filters.addEventListener('reset', () => {
+  clearTimeout(searchTimer);
+  lastReportedQuery = undefined;
+  setTimeout(update, 0);
+});
 window.addEventListener('popstate', restore);
 restore();
 filters.hidden = false;

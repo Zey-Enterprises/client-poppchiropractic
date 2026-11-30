@@ -1,7 +1,7 @@
 ---
 title: Contact and directions
 permalink: /patients/directions-contact/
-description: Find Popp Chiropractic in Casper, open the map, call the practice or book a visit.
+description: Find Popp Chiropractic in Casper, open the map, call the practice, or book a visit.
 legacy_source: https://www.poppchiropractic.com/directions-contact
 ---
 
@@ -30,4 +30,4 @@ legacy_source: https://www.poppchiropractic.com/directions-contact
 
 ## General questions
 
-{% include visitor-form.html kind="contact" %}
+Call <a href="tel:{{ office.phone_href }}">{{ office.phone }}</a> for help with appointments, paperwork, or other questions.

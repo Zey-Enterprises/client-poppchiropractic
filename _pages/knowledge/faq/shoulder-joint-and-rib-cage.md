@@ -3,7 +3,7 @@ title: "Why does shoulder movement involve the rib cage and upper back?"
 permalink: "/knowledge/faq/shoulder-joint-and-rib-cage/"
 layout: "faq-entry"
 content_type: "FAQ"
-description: "The rope handout distinguishes arm motion, shoulder blade motion and thoracic movement."
+description: "The rope handout distinguishes arm motion, shoulder blade motion, and thoracic movement."
 faq_topic: "Exercise and self-treatment"
 faq_sources:
   - title: "Shoulder mobilization and end range stabilization exercise protocol using a rope"

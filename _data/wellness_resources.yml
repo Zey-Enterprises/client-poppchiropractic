@@ -1,15 +1,3 @@
-- id: "neck-flex"
-  category: "movement"
-  title: "Neck Flex"
-  description: "A head harness for exercises that use resistance, including neck rotation."
-  images:
-    - src: "/assets/images/legacy/4bc833b1d1d358316b8a.jpg"
-      alt: "Neck Flex equipment"
-    - src: "/assets/images/legacy/59052ab236ef2a6fdb12.jpg"
-      alt: "Diagram of neck and shoulder crossover"
-  links:
-    - url: "https://www.theneckflex.com/"
-
 - id: "uniplane-rocker"
   category: "movement"
   title: "Wooden Uniplane Rocker"
@@ -29,16 +17,6 @@
       alt: "Wooden Wobble balance board"
   links:
     - url: "https://www.optp.com/Wooden-Wobble?kw=wobble%20board"
-
-- id: "roadpro-corner-protector"
-  category: "movement"
-  title: "RoadPro tarp corner protector"
-  description: "A molded tarp protector repurposed as a tool in hip and gluteal mobilization."
-  images:
-    - src: "/assets/images/legacy/dc193210f4f0c002d551.jpg"
-      alt: "RoadPro corner protector"
-  links:
-    - url: "https://www.amazon.com/RoadPro-RPCP-Tarp-Corner-Protector/dp/B008NJPMQ2/ref=sr_1_2?dchild=1&keywords=roadpro+roadpro+rpcp+tarp+corner+protector&qid=1627572366&sr=8-2"
 
 - id: "battle-rope"
   category: "movement"
@@ -75,14 +53,6 @@
   links:
     - url: "https://emr-tek.com/products/firedragon"
 
-- id: "midwest-red-light"
-  category: "light"
-  title: "Midwest Red Light Therapy"
-  description: "A lighting supplier with indoor bulbs, eyewear and red-light devices."
-
-  links:
-    - url: "https://midwestredlighttherapy.com/"
-
 - id: "sperti"
   category: "light"
   title: "Sperti UVA and UVB lights"
@@ -104,35 +74,6 @@
   description: "Specialty lighting for indoor spaces, including red-light and other low-blue-light options."
   links:
     - url: "https://getchroma.co/"
-
-- id: "red-light-man"
-  category: "light"
-  title: "Red Light Man"
-  description: "A manufacturer of red and near-infrared bulbs and panels."
-  links:
-    - url: "https://redlightman.com/"
-
-- id: "red-rush-360"
-  category: "light"
-  title: "RedRush 360 owner’s manual"
-  description: "The manufacturer’s manual covers setup and operation for the RedRush 360 and 360 Pro."
-  note: "This model is no longer sold by the manufacturer."
-  images:
-    - src: "/assets/images/legacy/34f66cc1dc541fb8e3f9.jpg"
-      alt: "Red Rush 360 device"
-  links:
-    - url: "https://cdn.shopify.com/s/files/1/2683/7232/files/redrush360-manual-text-v8.pdf?v=1672970355"
-
-- id: "ooler"
-  category: "sleep"
-  title: "Ooler sleep system support"
-  description: "Sleepme provides repair guides for this water-cooled mattress pad system."
-  note: "This model is no longer in production."
-  images:
-    - src: "/assets/images/legacy/ed3823e776e41d66cd35.jpg"
-      alt: "Ooler sleep system"
-  links:
-    - url: "https://help.sleep.me/repair-guides-ooler"
 
 - id: "thera-cane"
   category: "sleep"
@@ -175,84 +116,12 @@
   links:
     - url: "https://www.swansonvitamins.com/swanson-premium-full-spectrum-boswellia-curcumin-60-caps"
 
-- id: "infla-norm"
-  category: "nutrition"
-  title: "Infla-norm by Empirical Labs"
-  description: "A branded supplement from Empirical Labs."
-  note: "Call our office for questions about this supplement."
-  contact: practice
-
-- id: "cherry-flex"
-  category: "nutrition"
-  title: "Cherry Flex by Brownwood Acres"
-  description: "A concentrated tart cherry product from Brownwood Acres."
-  note: "Call our office to clarify which product was discussed at your visit."
-  contact: practice
-
 - id: "carlson-fish-oil"
   category: "nutrition"
   title: "Carlson’s Very Finest Fish Oil"
   description: "Carlson’s lemon-flavored liquid fish oil supplies the omega-3 fats EPA and DHA."
   links:
     - url: "http://www.swansonvitamins.com/carlson-very-finest-fish-oil-omega-3-lemon-16-9-fl-oz-500-ml-liquid"
-
-- id: "bromelain"
-  category: "nutrition"
-  title: "Life Extension enteric-coated bromelain"
-  description: "Life Extension’s enteric-coated bromelain is a pineapple enzyme supplement in tablet form."
-  images:
-    - src: "/assets/images/legacy/11845272313034c35cd9.jpg"
-      alt: "Bromelain packaging"
-  links:
-    - url: "https://www.lifeextension.com/vitamins-supplements/item01203/specially-coated-bromelain"
-
-- id: "magtech"
-  category: "nutrition"
-  title: "MagTech magnesium"
-  description: "A Natural Stacks magnesium supplement that combines different forms of magnesium."
-  images:
-    - src: "/assets/images/legacy/942324e563e71207551a.jpg"
-      alt: "MagTech packaging"
-  links:
-    - url: "https://www.amazon.com/Natural-Stacks-Magnesium-Cognitive-Supplement/dp/B00HZWHGJ4"
-
-- id: "spermidine"
-  category: "nutrition"
-  title: "Oxford Healthspan spermidine"
-  description: "Oxford Healthspan’s spermidine supplement. The manufacturer provides a full ingredient label."
-  images:
-    - src: "/assets/images/legacy/dad000598b9c83a113f3.jpg"
-      alt: "Oxford Healthspan packaging"
-  links:
-    - url: "https://oxfordhealthspan.com/"
-
-- id: "akkermansia"
-  category: "nutrition"
-  title: "Pendulum Akkermansia probiotic"
-  description: "A Pendulum probiotic containing Akkermansia muciniphila."
-  images:
-    - src: "/assets/images/legacy/5b6477d1bc5489dc1c6f.jpg"
-      alt: "Pendulum packaging"
-  links:
-    - url: "https://pendulumlife.com/"
-
-- id: "mitopure"
-  category: "nutrition"
-  title: "Mitopure"
-  description: "Timeline’s branded form of urolithin A."
-  images:
-    - src: "/assets/images/legacy/4fddab834f0d9e3f597c.png"
-      alt: "Mitopure packaging"
-  links:
-    - url: "https://www.timeline.com/"
-
-- id: "life-extension-discount"
-  category: "nutrition"
-  title: "Life Extension"
-  description: "Browse Life Extension’s supplement catalog and product labels."
-
-  links:
-    - url: "https://www.lifeextension.com/"
 
 - id: "hydrohealth"
   category: "water"
@@ -268,13 +137,6 @@
   links:
     - url: "https://25-ddw-hydrohealth.myshopify.com/products/10-ppm-hydro-health-promo-price-only-275-for-one-case-of-24-bottles-each-costs-11-45-delivered-x-500-ml-12-liters-including-s-h-compared-to-10-ppm-16-per-500-ml-imported-from-russia"
 
-- id: "hydrogen-water-generator"
-  category: "water"
-  title: "Choosing a hydrogen water generator"
-  description: "Learn what to look for when selecting a portable hydrogen water generator, including independent testing and product certification."
-  links:
-    - url: "https://molecularhydrogeninstitute.org/considerations-for-choosing-a-good-hydrogen-product/"
-
 - id: "lifetime-crossfit"
   category: "local"
   title: "LifeTime Health and Fitness"
@@ -284,24 +146,18 @@
       alt: "LifeTime Health and Fitness"
     - src: "/assets/images/legacy/7972ee3a72885e8b3d83.jpg"
       alt: "CrossFit 307"
-  links:
-    - url: "https://www.lifetime307.com/"
 
 - id: "kristen-zook"
   category: "local"
   title: "Kristen Zook, CMT"
   description: "Massage therapy contact at 3211 Energy Ln, Suite 300, Casper, WY 82604."
   phone: "307-277-0358"
-  links:
-    - url: "tel:+13072770358"
 
 - id: "307-massage"
   category: "local"
   title: "307 Massage"
   description: "A Casper massage practice."
   phone: "307-267-7124"
-  links:
-    - url: "tel:+13072677124"
 
 - id: "body-sculpting-curves"
   category: "local"
@@ -322,39 +178,19 @@
   links:
     - url: "https://molecularhydrogeninstitute.org/"
 
-- id: "found-my-fitness"
-  category: "research"
-  title: "FoundMyFitness"
-  description: "Interviews and articles about exercise, nutrition and health research."
-  images:
-    - src: "/assets/images/legacy/67780752ee39c6c74958.jpg"
-      alt: "FoundMyFitness resource graphic"
-  links:
-    - url: "https://www.foundmyfitness.com/"
-
-- id: "ergolog"
-  category: "research"
-  title: "Ergo-Log"
-  description: "An independent publication covering exercise, nutrition and performance research."
-  images:
-    - src: "/assets/images/legacy/864beb6593844076ad02.jpg"
-      alt: "Nutrition research illustration"
-  links:
-    - url: "https://www.ergo-log.com/"
-
-- id: "suppversity"
-  category: "research"
-  title: "SuppVersity"
-  description: "An independent publication covering exercise and nutrition research."
-  images:
-    - src: "/assets/images/legacy/aa89f71f16b9ead1d31c.jpg"
-      alt: "Exercise science illustration"
-  links:
-    - url: "https://suppversity.blogspot.com/"
-
 - id: "carbogenics"
   category: "sleep"
   title: "Carbogenics CO₂ therapy"
   description: "A supplier of equipment for carbon dioxide delivery."
   links:
     - url: "https://carbogenetics.com/"
+
+- id: "integrated-fitness-coaching"
+  category: "coaching"
+  title: "Integrated Fitness Coaching"
+  description: "Whole-person coaching that connects exercise, nutrition, and recovery with emotional regulation, relationships, and clearer thinking about your values and decisions. The approach helps you build sustainable habits and become more self-directed in your physical, intellectual, and personal development."
+  images:
+    - src: "/assets/images/ifc-logo.png"
+      alt: "Integrated Fitness Coaching logo"
+  links:
+    - url: "https://www.integratedfitnesscoaching.com/"

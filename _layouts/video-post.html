@@ -16,7 +16,14 @@ layout: default
       <p>{{ video_record.description | strip | escape | newline_to_br }}</p>
     </div>
   {% endif %}
-  <div class="video-content">{{ content }}</div>
+  <div class="video-content">
+    {% if video_id == 'yz0NQjsloAc' or video_id == 'j7lMzuWbIlM' %}
+      {% capture video_notice %}</iframe><figcaption>This video is being retained temporarily and may be updated or replaced in the near future.</figcaption></figure>{% endcapture %}
+      {{ content | replace_first: '</iframe></figure>', video_notice }}
+    {% else %}
+      {{ content }}
+    {% endif %}
+  </div>
   {% include video-timecodes.html record=video_record id=video_id %}
   {% include related.html %}
   <p><a href="{{ '/knowledge/videos/' | relative_url }}">Browse the video library</a></p>

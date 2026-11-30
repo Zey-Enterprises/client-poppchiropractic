@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% capture title %}{{ page.title }}{% unless page.url == '/' %} | {{ site.title }}{% endunless %}{% endcapture %}
+  {% if page.layout == 'resource-index' %}<meta name="format-detection" content="telephone=no">{% endif %}
+  {% capture title %}{{ page.seo_title | default: page.title }}{% unless page.url == '/' %} | {{ site.title }}{% endunless %}{% endcapture %}
   <title>{{ title | escape }}</title>
   {% assign page_description = page.description | default: page.excerpt | markdownify | strip_html | normalize_whitespace | truncate: 160 | default: site.description %}
   <meta name="description" content="{{ page_description | escape }}">
@@ -24,8 +25,10 @@
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
   {% if page.url == '/' %}{% include practice-schema.html %}{% endif %}
+  {% include analytics.html %}
   <script defer src="{{ '/assets/js/site.js' | relative_url }}"></script>
   <script defer src="{{ '/assets/js/heading-permalinks.js' | relative_url }}"></script>
+  {% if page.practice_history %}<script defer src="{{ '/assets/js/practice-history.js' | relative_url }}"></script>{% endif %}
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
   {% include header.html %}

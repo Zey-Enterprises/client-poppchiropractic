@@ -1,13 +1,13 @@
 ---
 layout: home
 title: Popp Chiropractic & Rehab PC
+seo_title: Popp Chiropractic & Rehab PC | Poppkinetics Chiropractic Method
+description: Scott Popp developed the Poppkinetics Chiropractic Method in Casper, Wyoming, with an emphasis on movement, strength, range of motion, and deep core activation.
 permalink: /
-hero_heading: Chiropractic care in Casper
-hero_open: Restoring healthy
-hero_emphasis: expansion
-hero_close: of the spine and human frame
+practice_history: true
+hero_heading: The Poppkinetics Chiropractic Method is based on the physiology of not only reducing symptoms but restoring proper locomotion, strength and range, and activation of the deep core system.
 welcome_description: Scott Popp introduces his practice and explains the philosophy behind his approach to chiropractic care.
-method_title: The Expansion Method
+method_title: Poppkinetics Chiropractic Method
 method_url: /approach/#expansion-method
 ---
-Developed by Scott Popp, D.C., over 35 years of practice, the Expansion Method draws on how the body lengthens, rotates and changes position during everyday movement.
+Scott Popp, D.C., developed the Poppkinetics Chiropractic Method.

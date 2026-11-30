@@ -1,9 +1,9 @@
 ---
-title: "What are retraction, flexion and rotation in neck exercises?"
+title: "What are retraction, flexion, and rotation in neck exercises?"
 permalink: "/knowledge/faq/neck-strength-movements/"
 layout: "faq-entry"
 content_type: "FAQ"
-description: "The clip discusses retraction, flexion and rotation as different movements."
+description: "The clip discusses retraction, flexion, and rotation as different movements."
 faq_topic: "Exercise and self-treatment"
 faq_sources:
   - title: "Neck flexion and rotation strengthening for pain reduction and a natural face lift."

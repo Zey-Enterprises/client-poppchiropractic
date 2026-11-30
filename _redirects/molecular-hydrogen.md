@@ -1,7 +1,7 @@
 ---
 layout: redirect
 permalink: /molecular-hydrogen/
-redirect_to: "/wellness/#hydrogen-water-generator"
+redirect_to: "/wellness/#molecular-hydrogen-institute"
 sitemap: false
 search: false
 ---

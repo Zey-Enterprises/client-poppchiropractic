@@ -2,7 +2,7 @@
 title: Chiropractic services
 permalink: /care/services/
 layout: services
-description: Learn about mobilization, therapeutic exercise and self-treatment education at Popp Chiropractic.
+description: Learn about mobilization, therapeutic exercise, and self-treatment education at Popp Chiropractic.
 legacy_source: https://www.poppchiropractic.com/services-forms
 ---
 

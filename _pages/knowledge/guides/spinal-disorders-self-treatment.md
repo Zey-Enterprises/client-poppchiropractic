@@ -5,10 +5,10 @@ layout: "page"
 content_type: "Guide"
 legacy_source: "https://www.poppchiropractic.com/self-treatment-online-course"
 related: ["/knowledge/guides/spinal-disorders-patient-guide/"]
-description: "Scott Popp’s self-treatment guide to movement, treatment choices and recovery."
+description: "Scott Popp’s self-treatment guide to movement, treatment choices, and recovery."
 ---
 
-This self-treatment edition by Scott Popp, D.C., covers 15 topics on spinal movement, treatment choices and recovery.
+This self-treatment edition by Scott Popp, D.C., covers 15 topics on spinal movement, treatment choices, and recovery.
 
 [Explore the illustrated exercise protocols](/knowledge/#exercises).
 

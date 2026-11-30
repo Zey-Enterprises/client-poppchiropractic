@@ -5,8 +5,8 @@ layout: default
   <div class="hero-type">
     <p class="location">{{ site.data.practice.city }}, {{ site.data.practice.state }}</p>
     <h1>{{ page.hero_heading | escape }}</h1>
-    <p class="hero-tagline">{{ page.hero_open }} <em>{{ page.hero_emphasis }}</em> {{ page.hero_close }}</p>
     <p class="hero-intro">We combine hands-on chiropractic care with exercise and guidance you can use outside the office.</p>
+    <p class="hero-intro">Scott Popp, D.C., has {% include practice-history.html %} of practice.</p>
     <div class="actions">{% include booking.html %}<a class="plain" href="tel:{{ site.data.practice.phone_href }}">{{ site.data.practice.phone }}</a></div>
   </div>
   <figure class="hero-video" id="welcome-video">
@@ -30,3 +30,24 @@ layout: default
 </section>
 
 {% include home-recent.html %}
+
+<section class="wrap hub home-education" aria-labelledby="home-education-title">
+  <h2 id="home-education-title">Educational offerings</h2>
+  <ul class="card-grid education-grid">
+    <li>
+      <p class="education-status">Coming soon</p>
+      <h3>Podcast</h3>
+      <p>A professional podcast from Popp Chiropractic about chiropractic care, movement, and physiology.</p>
+    </li>
+    <li>
+      <p class="education-status">Coming soon</p>
+      <h3>Physiology Review</h3>
+      <p>A monthly subscription planned to include new physiology reviews, transcripts, and access to previous reviews.</p>
+    </li>
+    <li>
+      <p class="education-status">Coming soon</p>
+      <h3>Teachable Courses</h3>
+      <p>Self-treatment courses and educational modules planned for Teachable.</p>
+    </li>
+  </ul>
+</section>

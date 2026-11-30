@@ -16,7 +16,7 @@ faq_video:
   seconds: 20
 ---
 
-A proposed explanation for how light affects cells is different from measuring whether a lighting change affects a health outcome in people. Scott introduces this talk as an example of looking at the environment when thinking about health. He contrasts questions about lighting and daily surroundings with the questions people often ask him about food, herbs and supplements. He uses that distinction to introduce the seminar’s discussion of light and mitochondria.
+A proposed explanation for how light affects cells is different from measuring whether a lighting change affects a health outcome in people. Scott introduces this talk as an example of looking at the environment when thinking about health. He contrasts questions about lighting and daily surroundings with the questions people often ask him about food, herbs, and supplements. He uses that distinction to introduce the seminar’s discussion of light and mitochondria.
 
 This theme also helps place the recording alongside his introductory Biohacking article, where he includes several kinds of everyday activity rather than defining the term as a supplement program. The seminar contains broader theories about light exposure and health. The introduction establishes why Scott brings the subjects together. It does not establish that any particular lamp, product or schedule produces a clinical benefit.
 

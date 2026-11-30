@@ -205,7 +205,7 @@
   document.body.appendChild(toast);
 
   for (const heading of document.querySelectorAll("main .reading h2, main .reading h3, main .reading h4, main .hub-section > h2")) {
-    if (heading.closest("nav, dialog, .ifc-annotation-layer, [hidden]") || !heading.textContent.trim()) continue;
+    if (heading.closest("nav, dialog, .ifc-annotation-layer, [hidden], [data-no-heading-permalink]") || !heading.textContent.trim()) continue;
     if (heading.querySelector(".header-link")) continue;
     if (!heading.id) {
       const slug = heading.textContent.normalize("NFKD").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "section";

@@ -7,10 +7,7 @@ layout: default
     <p class="lede">{{ page.description | escape }}</p>
   </header>
   {{ content }}
-  <section class="hub-section" id="back-recovery-course">
-    <h2>Back recovery course</h2>
-    <p>This course covers self-treatment for back problems. Enrollment is currently unavailable online. Call <a href="tel:{{ site.data.practice.phone_href }}">{{ site.data.practice.phone }}</a> to ask about current options.</p>
-  </section>
+  <p id="back-recovery-course"><a href="{{ '/knowledge/guides/spinal-disorders-self-treatment/' | relative_url }}">Read the spinal disorders self-treatment guide</a>.</p>
   <div class="actions">{% include booking.html %}</div>
-  <p id="forms">Preparing for your appointment? <a href="{{ '/patients/#forms' | relative_url }}">See patient forms and Medicare information</a>.</p>
+  <p id="forms">Preparing for your appointment? <a href="{{ '/patients/#forms' | relative_url }}">Find your assigned paperwork in Jane App</a>.</p>
 </article>
